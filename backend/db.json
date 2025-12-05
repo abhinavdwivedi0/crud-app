@@ -1,0 +1,24 @@
+{
+  "employees": [
+    {
+      "id": "33a8",
+      "username": "Jane Doe",
+      "email": "jane@gmail.com",
+      "password": "123",
+      "empId": "EMP980",
+      "designation": "Developer",
+      "age": "28",
+      "dateOfJoining": "2025-10-27"
+    },
+    {
+      "id": "6dfa",
+      "username": "manish",
+      "email": "manish@gmail.com",
+      "password": "789456123",
+      "empId": "EMP111",
+      "designation": "HR",
+      "age": "35",
+      "dateOfJoining": "2003-09-12"
+    }
+  ]
+}
